@@ -1,0 +1,5 @@
+numero;planejadas;entregues;percentual;metaAtingida
+1;10;9;90.00;true
+2;12;8;66.67;false
+3;15;15;100.00;true
+4;10;7;70.00;false

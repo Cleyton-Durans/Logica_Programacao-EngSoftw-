@@ -1,0 +1,7 @@
+# Executaveis compilados
+*.exe
+*.out
+monitor
+
+# Historico gerado localmente
+data/historico_sprints.csv
